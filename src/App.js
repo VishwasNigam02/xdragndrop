@@ -75,7 +75,7 @@ function App() {
   return (
     <main className="card">
       <h1>Drag & Drop Digits</h1>
-      <p className="subtitle">Drag the boxes to reorder the digits 0-9.</p>
+      <p className="subtitle">Drag the boxes to reorder the digits 0–9.</p>
       <ol className="grid">
         {digits.map((digit, index) => (
           <li
