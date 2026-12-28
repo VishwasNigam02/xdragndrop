@@ -2,6 +2,8 @@
 
 A small React app for reordering the digits 0 to 9 by dragging their boxes.
 
+**Live demo:** https://xdragndrop-phi.vercel.app
+
 ## Features
 
 - Drag a box onto another one to move it there. The digits in between shift by one place instead of swapping.
